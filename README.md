@@ -59,13 +59,13 @@ Linux & macOS:
 - NGC 4889
 - OJ 287
 
-*You can add more in [blackHoleData.json](blackHoleData.json)*
+*You can add more in [blackHoleData.json](config/blackHoleData.json)*
 
 ## Einstein's Field Equations & The Schwarzschild Metric
 
 ## Geodesics Solver
 
-## Runga-Kutta 4
+## Runge-Kutta 4
 
 ## Calculating Radii
 
