@@ -5,6 +5,39 @@
 
 Essential Question: *What path does a light ray take as it approaches different non-spinning black holes?*
 
+## Table of Contents
+* [Installation & Setup](#setup-instead-of-downloading-release)
+* [Usage Guide](#usage)
+* [Image Gallery](#gallery)
+
+## Black Holes included in project:
+- Sagittarius A
+- Meisser 87
+- Phoenix A
+- TON 618
+- Holmberg 15A
+- Cygnus x-1
+- Gaia BH1
+- IC 1101
+- NGC 4889
+- OJ 287
+
+*You can add more in [blackHoleData.json](config/blackHoleData.json)*
+
+## Einstein's Field Equations & The Schwarzschild Metric
+
+## Geodesics Solver
+
+## Runge-Kutta 4
+
+## Calculating Radii
+
+## Avoiding a Quasi-Static Simulation
+
+## Hawking Radiation
+
+## Temperature from Mass
+
 ## Setup (instead of downloading release)
 ### Prerequisites
 - C++17 or newer
@@ -45,35 +78,11 @@ Linux & macOS:
 
 ## Usage
 
-
-
-## Black Holes included in project:
-- Sagittarius A
-- Meisser 87
-- Phoenix A
-- TON 618
-- Holmberg 15A
-- Cygnus x-1
-- Gaia BH1
-- IC 1101
-- NGC 4889
-- OJ 287
-
-*You can add more in [blackHoleData.json](config/blackHoleData.json)*
-
-## Einstein's Field Equations & The Schwarzschild Metric
-
-## Geodesics Solver
-
-## Runge-Kutta 4
-
-## Calculating Radii
-
-## Avoiding a Quasi-Static Simulation
-
-## Hawking Radiation
-
-## Temperature from Mass
+(add table here later)
+    - controls
+    - settings.json
+    - black hole json
+    - light ray json
 
 ## Gallery
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">

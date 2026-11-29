@@ -13,9 +13,9 @@ long double UNIVERSE_SIZE;
 std::vector<BlackHole> blackHoles;
 
 void collectJSON() {
-    std::ifstream configFile(CONFIG_DIR "/config.json");
+    std::ifstream configFile(CONFIG_DIR "/settings.json");
     if (!configFile.is_open()) {
-        std::cerr << "Failed to open config.json" << std::endl;
+        std::cerr << "Failed to open settings.json" << std::endl;
         return;
     }
 
