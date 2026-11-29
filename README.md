@@ -5,7 +5,7 @@
 
 Essential Question: *What path does a light ray take as it approaches different non-spinning black holes?*
 
-## Table of Contents
+## Quick Links
 * [Installation & Setup](#setup-instead-of-downloading-release)
 * [Usage Guide](#usage)
 * [Image Gallery](#gallery)
@@ -31,6 +31,25 @@ Essential Question: *What path does a light ray take as it approaches different 
 ## Runge-Kutta 4
 
 ## Calculating Radii
+The escape velocity equation, which tell you how fast you need to go to escape the pull of a black hole is:
+
+$$v_e = \sqrt{\frac{2GM}{r}}$$
+
+Since the speed of light is the fastest thing in the unviverse, we substitute in $c$ for $v_e$ and solving for $r$ we get the Schwarzschild radius which basically tells us the point of no return. 
+
+$$r_s = \frac{2GM}{c^2}$$
+
+In the code:
+```c++
+constexpr long double G = 6.67430e-11;
+constexpr long double C = 299792458.L;
+constexpr long double SOLAR_MASS = 1.98847e30;
+
+inline long double calculateSchwarzschildRadius(long double mass) {
+    long double meters = (2.L * G * mass) / (C * C);
+    return meters / 1000.L;
+}
+```
 
 ## Avoiding a Quasi-Static Simulation
 
