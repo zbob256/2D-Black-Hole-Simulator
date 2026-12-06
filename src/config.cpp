@@ -2,7 +2,6 @@
 #include <nlohmann/json.hpp>
 #include <fstream>
 #include <iostream>
-#include "physics.hpp"
 
 using json = nlohmann::json;
 
@@ -39,7 +38,7 @@ void collectJSON() {
             blackHoleFile >> data;
 
             for (auto& [name, info] : data.items()) {
-                long double mass = info.at("solarMass").get<long double>() * SOLAR_MASS;
+                long double mass = info.at("solarMass").get<long double>();
                 float distance = info.at("distanceFromCenter").get<float>();
                 float angle = info.at("degrees").get<float>();
                 bool visible = info.at("show").get<bool>();

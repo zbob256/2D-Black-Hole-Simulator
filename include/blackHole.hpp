@@ -11,14 +11,17 @@ struct BlackHole {
     long double photonSphere;
     long double accretionDisk;
     bool visible;
+    bool supermassive;
+    long double solarMass;
 
-    BlackHole(float distance, float angle, long double mass, bool visible) {
+    BlackHole(float distance, float angle, long double solarMass, bool visible) {
         this->distance = distance;
         this->angle = angle * (M_PI / 180);
-        this->mass = mass;
+        this->solarMass = solarMass;
+        this->mass = solarMass * SOLAR_MASS;
         this->schwarzschildRadius = calculateSchwarzschildRadius(mass);
-        this->photonSphere = schwarzschildRadius * 1.5;
-        this->accretionDisk = schwarzschildRadius * 3;
+        this->photonSphere = schwarzschildRadius * 1.5L;
+        this->accretionDisk = schwarzschildRadius * 3.L;
         this->visible = visible;
     }
 };
