@@ -33,10 +33,8 @@ int main() {
     if (icon.pixels) {
         glfwSetWindowIcon(window, 1, &icon);
         stbi_image_free(icon.pixels);
-    }
-    else {
-        std::cerr << "Failed to load window icon: "
-                << stbi_failure_reason() << '\n';
+    } else {
+        std::cerr << "Failed to load window icon: " << stbi_failure_reason() << '\n';
     }
 
     glfwMakeContextCurrent(window);

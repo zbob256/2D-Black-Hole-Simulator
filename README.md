@@ -40,15 +40,21 @@ Since the speed of light is the fastest thing in the unviverse, we substitute in
 $$r_s = \frac{2GM}{c^2}$$
 
 In the code:
-```c++
-constexpr long double G = 6.67430e-11;
-constexpr long double C = 299792458.L;
-constexpr long double SOLAR_MASS = 1.98847e30;
-
+```cpp
 inline long double calculateSchwarzschildRadius(long double mass) {
     long double meters = (2.L * G * mass) / (C * C);
     return meters / 1000.L;
 }
+```
+
+The photon sphere is 1.5 times the Schwarzschild radius because the equation is the same except having a coefficient of 3 instead of 2. The same is for the the start of the accretion disk, which has a coefficient of 6. So, we multiply the Schwarzschild radius by 1.5 for the photon sphere, and 3 for the start of the accretion disk.
+
+$$r_s = \frac{3GM}{c^2}$$
+$$r_s = \frac{6GM}{c^2}$$
+
+```cpp title="include/blackHole.hpp"
+this->photonSphere = schwarzschildRadius * 1.5;
+this->accretionDisk = schwarzschildRadius * 3;
 ```
 
 ## Avoiding a Quasi-Static Simulation
