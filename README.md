@@ -62,7 +62,7 @@ this->accretionDisk = schwarzschildRadius * 3;
 ```
 
 ### A Problem with the Width of the Accretion Disk
-Now, the width of the accretion disk is much more circumstancial. It depends on how much gas is being fed in by companion stars. Furthermore, the width of the accretion disk also relies on the momentum of the incoming gas, and the exact position and distance of the gas supply. Therefore, there isn't a single fixed formula for the outer edge. However, I still wanted to implement some sort of equations to keep the idea of having everything be accurate to real astrophysics equations, so I thought of finding a correlation between angular momentum and the size of black holes. I thought, that in general, the bigger a black hole is, the more matter it will pull it from outside. Thus, farther matter will have more time to accelerate and join the accretion disk with more speed, and also angular momentum. It isn't as good as mapping out companion stars nearest to each black hole, but since that would be tedious to add new black holes, this felt like the next best solution.
+Now, the width of the accretion disk is much more circumstancial. It depends on how much gas is being fed in by companion stars. Furthermore, the width of the accretion disk also relies on the momentum of the incoming gas, and the exact position and distance of the gas supply. Therefore, there isn't a single fixed formula for the outer edge. However, I still wanted to implement some sort of equations to keep the idea of having everything be accurate to real astrophysics equations, so I thought to
 
 
 
