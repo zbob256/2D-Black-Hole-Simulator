@@ -10,7 +10,6 @@
 
 GLuint VAO, VBO;
 GLuint shaderProgram;
-const int concentricRings = 20;
 
 GLuint compileShader(GLenum type, const char* path) {
     std::ifstream file(path);
@@ -122,6 +121,7 @@ void drawCircle(float x, float y, float radius, float r, float g, float b, float
 
 void render(const BlackHole& blackHole) {
     float accretionDisk = static_cast<float>(blackHole.accretionDisk / UNIVERSE_SIZE);
+    float outerAccretionDisk = static_cast<float>(blackHole.outerAccretionDisk / UNIVERSE_SIZE);
     float photonSphere = static_cast<float>(blackHole.photonSphere / UNIVERSE_SIZE);
     float distance = static_cast<float>(blackHole.distance / UNIVERSE_SIZE);
 
@@ -129,9 +129,9 @@ void render(const BlackHole& blackHole) {
     float y = distance * sin(blackHole.angle);
 
     // least bright ring -> to most bright ring
-    for (int i = concentricRings; i > 0; i--) {
-
-        drawCircle(x, y, accretionDisk * 2.L, 0.95f, 0.4f, 0.f, 1.f);
+    for (int i = BlackHole::concentricRings; i > 0; i--) {
+        
+        drawCircle(x, y, accretionDisk + (outerAccretionDisk / i), 0.95f, 0.4f, 0.f, 0.f + (i / BlackHole::concentricRings));
     }
 
     // steep falloff into plunging region
