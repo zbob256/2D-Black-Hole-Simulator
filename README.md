@@ -3,7 +3,7 @@
 # 2D-Black-Hole-Simulator
 <img src="media/temporary.png" width="400"/>
 
-Essential Question: *What path does a light ray take as it approaches different non-spinning black holes?*
+*What path does a light ray take as it approaches different non-spinning black holes?*
 
 ## Quick Links
 * [Installation & Setup](#setup-instead-of-downloading-release)
@@ -53,7 +53,9 @@ $$r_s = \frac{3GM}{c^2}$$
 $$= 1.5 r_s$$
 
 Using Shakura-Sunyaev Model so Innermost Stable Circular Orbit is equal to Innermost Accretion Disk Ring:
+
 $$r_s = \frac{6GM}{c^2}$$
+
 $$= 3 r_s$$
 
 ```cpp
