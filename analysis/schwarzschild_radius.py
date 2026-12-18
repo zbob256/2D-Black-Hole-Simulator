@@ -2,23 +2,24 @@ import matplotlib.pyplot as plt
 import numpy as np
 from constants import *
 
-OFFSET_LABEL = 50
-
 def calculate_r_s(kg):
     return (2 * G * kg) / C**2
 
 def plot_black_hole(black_hole):
-    plt.scatter(black_hole_masses_kg[black_hole], calculate_r_s(black_hole_masses_kg[black_hole]), color="red")
-    plt.text(25 + OFFSET_LABEL, calculate_r_s(black_hole_masses_kg[black_hole]), black_hole)
+    mass = black_hole_masses_kg[black_hole]
+    plt.scatter(mass, calculate_r_s(mass), color="red")
+    plt.text(mass, calculate_r_s(mass), black_hole)
 
-
-x = np.linspace(0, 1.3 * calculate_r_s(10**41), 400)
+max_mass = max(black_hole_masses_kg.values())
+x = np.linspace(-1 * max_mass * 0.01, max_mass * 1.05, 400)
 y = calculate_r_s(x)
 
 plt.plot(x, y)
 plt.title("Schwarzschild Radius")
+plt.xlabel("Mass (kg)")
+plt.ylabel("Schwarzschild Radius (m)")
 
-plot_black_hole("Sagittarius A*")
-plot_black_hole("TON 618")
+for bh in black_hole_masses_kg:
+    plot_black_hole(bh)
 
 plt.show()
